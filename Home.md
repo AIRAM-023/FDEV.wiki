@@ -1,29 +1,38 @@
-Overview
-Visual Studio Code (VS Code) is a lightweight, open-source code editor developed by Microsoft. It is designed to support a wide range of programming languages and development workflows, featuring powerful tools like debugging, version control, and extensions.
+**Technical Information**
+Project Name: Visual Studio Code - Open Source ("Code - OSS")
+Repository: [Visual Studio Code GitHub](https://github.com/microsoft/vscode)
 
-Core Technologies
-Electron: Framework for building cross-platform desktop applications using web technologies.
-Node.js: Server-side JavaScript runtime used for backend and extension functionality.
-TypeScript: Primary programming language for the codebase, ensuring type safety and developer efficiency.
-HTML & CSS: Utilized for rendering the UI and styling components.
+Core Technologies:
+Electron: For building cross-platform desktop applications.
+Node.js: Backend runtime.
+TypeScript: Main programming language.
+HTML/CSS: For rendering the user interface.
 
-Project Structure
-src: Contains the main source code, including the core editor, debugging support, and integrated terminal.
-extensions: Folder for built-in extensions such as JavaScript, Python, and Markdown support.
-build: Tools and scripts for building the application across different platforms.
-test: Automated tests for verifying the codebase.
+Source Structure:
+src: Core source code including editor and terminal.
+extensions: Built-in language extensions.
+build: Scripts for compiling and packaging.
+test: Contains test suites for code validation.
+License: MIT License
+Contributing: Guidelines include setting up the development environment, submitting pull requests, and following coding standards. A detailed guide is available in the [How to Contribute](https://github.com/microsoft/vscode/wiki/How-to-Contribute) page.
+Dev Containers: Includes support for Dev Containers and GitHub Codespaces for streamlined development.
 
-Features
-Code Editing: Syntax highlighting, code navigation, and IntelliSense for various languages.
-Extensions Marketplace: Thousands of community and official extensions for enhancing functionality.
-Debugger: Integrated debugging for JavaScript, TypeScript, and more.
-Git Integration: Built-in Git commands for version control, including staging, committing, and branching.
+General Characteristics
+Purpose: VS Code is a code editor designed for core developer workflows like editing, debugging, and version control.
+Platform Support: Available for Windows, macOS, and Linux.
 
-Development Workflow
-Contribution: Follow guidelines for pull requests, code reviews, and issue tracking.
-Branching: Standard branch structure with main as the default branch.
-Testing: Unit tests using Mocha and integration tests for validating core functionality.
-
-Dependencies
-Requires Node.js and Git for development setup.
-Use yarn for managing packages and dependencies.
+Key Features:
+Extensible: Thousands of extensions available in the marketplace.
+Built-in Git Integration: Source control support without additional configuration.
+Lightweight Debugger: Debugging tools built directly into the editor.
+Customization: Users can customize themes, keybindings, and settings.
+Release Cycle: Monthly updates with new features and bug fixes.
+Feedback and Community:
+Feature requests and bug tracking through [GitHub Issues](https://github.com/microsoft/vscode/issues).
+Community engagement via [GitHub Discussions](https://github.com/microsoft/vscode-discussions/discussions) and social media.
+Additional Project Details
+Bundled Extensions: Built-in support for popular languages like JSON, JavaScript, and Python.
+Development Tools:
+Docker Integration: Setup via Dev Containers for consistent development environments.
+Code of Conduct: Adopts the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/).
+Related Projects: Links to separate repositories for core components like debug adapters.
